@@ -1,0 +1,37 @@
+{
+  "required": [
+    [
+      "r1",
+      "seed"
+    ],
+    [
+      "r1",
+      "version"
+    ]
+  ],
+  "observations": [
+    {
+      "run": "r1",
+      "field": "seed",
+      "value": 2,
+      "role": "default",
+      "locator": "code:4"
+    },
+    {
+      "run": "r1",
+      "field": "seed",
+      "value": 0,
+      "role": "effective",
+      "locator": "log:8"
+    }
+  ],
+  "splits": {
+    "train": [
+      "a",
+      "b"
+    ],
+    "test": [
+      "b"
+    ]
+  }
+}
